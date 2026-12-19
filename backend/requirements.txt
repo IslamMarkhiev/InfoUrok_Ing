@@ -1,0 +1,12 @@
+# Backend платформы EduSpace (второй этап разработки).
+# Устанавливать ТОЛЬКО в единое виртуальное окружение проекта (MVP/.venv):
+#   python -m venv .venv
+#   .\.venv\Scripts\Activate.ps1
+#   pip install -r backend\requirements.txt
+
+fastapi==0.141.1
+uvicorn[standard]==0.53.0
+SQLAlchemy==2.0.54
+bcrypt==5.0.0
+# Нужен FastAPI для приёма multipart/form-data (загрузка файлов материалов)
+python-multipart==0.0.32

@@ -1,0 +1,6 @@
+export { httpAuthService } from './auth'
+export { httpFavoriteService } from './favorites'
+export { httpFileService } from './files'
+export { httpMaterialService } from './materials'
+export { httpProfileService } from './profile'
+export { httpViewedService } from './viewed'

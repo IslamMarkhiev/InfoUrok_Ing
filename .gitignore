@@ -1,0 +1,39 @@
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Backend (Python)
+# Виртуальное окружение одно на весь проект — в корне (MVP/.venv)
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Загруженные файлы материалов (локальное файловое хранилище второго этапа)
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/materials/
+!backend/uploads/videos/
+backend/uploads/materials/*
+backend/uploads/videos/*
+!backend/uploads/materials/.gitkeep
+!backend/uploads/videos/.gitkeep
+
+# Окружение и редакторы
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Логи
+*.log
+
+# Инструменты агента / IDE
+.kilo/

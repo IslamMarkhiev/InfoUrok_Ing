@@ -1,0 +1,10 @@
+{
+  "name": "eduspace",
+  "private": true,
+  "scripts": {
+    "dev": "node start.mjs",
+    "start": "node start.mjs",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint"
+  }
+}

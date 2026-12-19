@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ *
+ * Дизайн-токены: спокойная светлая палитра, один акцентный цвет,
+ * мягкие оттенки для категорий. Меняются в одном месте.
+ * ------------------------------------------------------------------ */
+@theme {
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+
+  --color-canvas: #f5f6fa;
+  --color-surface: #ffffff;
+  --color-line: #e7e9f1;
+  --color-line-strong: #d6dae6;
+
+  --color-ink: #141a2a;
+  --color-ink-soft: #48506a;
+  --color-ink-muted: #8189a0;
+
+  --color-brand-50: #eef1ff;
+  --color-brand-100: #e1e5ff;
+  --color-brand-200: #c6cffe;
+  --color-brand-300: #a3b1fc;
+  --color-brand-400: #7f8df7;
+  --color-brand-500: #5b63e8;
+  --color-brand-600: #4a4fd2;
+  --color-brand-700: #3d3fae;
+
+  --radius-card: 1rem;
+  --shadow-soft:
+    0 1px 2px rgb(20 26 42 / 4%), 0 10px 30px -18px rgb(20 26 42 / 18%);
+  --shadow-lift:
+    0 2px 6px rgb(20 26 42 / 6%), 0 18px 40px -22px rgb(20 26 42 / 28%);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100svh;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Требование UX: заметные focus-состояния на клавиатуре */
+  :focus-visible {
+    outline: 2px solid var(--color-brand-500);
+    outline-offset: 2px;
+    border-radius: 0.5rem;
+  }
+
+  ::placeholder {
+    color: var(--color-ink-muted);
+  }
+}
+
+/* Плавные, но ненавязчивые анимации появления */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.18s ease-out both;
+}
+
+.animate-rise-in {
+  animation: rise-in 0.24s ease-out both;
+}
+
+.animate-sheet-up {
+  animation: sheet-up 0.24s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-fade-in,
+  .animate-rise-in,
+  .animate-sheet-up {
+    animation: none;
+  }
+}
