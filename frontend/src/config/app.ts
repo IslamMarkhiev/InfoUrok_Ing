@@ -3,7 +3,7 @@
  * чтобы их можно было изменить в одном месте (требование раздела 4 ТЗ).
  */
 
-export const APP_NAME = 'EduSpace'
+export const APP_NAME = 'ishkol'
 export const APP_TAGLINE = 'Материалы для обучения в одном месте'
 export const APP_DESCRIPTION =
   'Находите готовые материалы для уроков, создавайте собственные и используйте ИИ-инструменты.'

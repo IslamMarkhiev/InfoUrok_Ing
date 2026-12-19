@@ -71,7 +71,7 @@ def _build_pdf(path: Path, title: str) -> int:
         path,
         title,
         [
-            "Демонстрационный файл платформы EduSpace",
+            "Демонстрационный файл платформы ishkol",
             "Файл создан автоматически при инициализации базы данных.",
         ],
     )
@@ -82,7 +82,7 @@ def _build_docx(path: Path, title: str) -> int:
         path,
         title,
         [
-            "Демонстрационный документ платформы EduSpace.",
+            "Демонстрационный документ платформы ishkol.",
             "Содержимое создано автоматически для проверки загрузки и скачивания файлов.",
         ],
     )
@@ -104,7 +104,7 @@ def _build_pptx(path: Path, title: str) -> int:
 
 
 def _build_text(path: Path, title: str) -> int:
-    return demo_files.write_text_file(path, f"{title}\nДемонстрационный текстовый файл EduSpace.\n")
+    return demo_files.write_text_file(path, f"{title}\nДемонстрационный текстовый файл ishkol.\n")
 
 
 def _build_csv(path: Path, title: str) -> int:
@@ -114,7 +114,7 @@ def _build_csv(path: Path, title: str) -> int:
 def _build_zip(path: Path, title: str) -> int:
     return demo_files.write_zip_file(
         path,
-        {"readme.txt": f"{title}\nДемонстрационный архив EduSpace.\n"},
+        {"readme.txt": f"{title}\nДемонстрационный архив ishkol.\n"},
     )
 
 

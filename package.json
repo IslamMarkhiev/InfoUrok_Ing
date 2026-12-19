@@ -1,5 +1,5 @@
 {
-  "name": "eduspace",
+  "name": "ishkol",
   "private": true,
   "scripts": {
     "dev": "node start.mjs",

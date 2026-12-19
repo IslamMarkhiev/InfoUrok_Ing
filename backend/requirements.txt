@@ -1,4 +1,4 @@
-# Backend платформы EduSpace (второй этап разработки).
+# Backend платформы ishkol (второй этап разработки).
 # Устанавливать ТОЛЬКО в единое виртуальное окружение проекта (MVP/.venv):
 #   python -m venv .venv
 #   .\.venv\Scripts\Activate.ps1

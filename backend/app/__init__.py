@@ -1,1 +1,1 @@
-"""Пакет приложения EduSpace (FastAPI)."""
+"""Пакет приложения ishkol (FastAPI)."""

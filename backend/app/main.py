@@ -28,8 +28,8 @@ async def lifespan(_: FastAPI) -> AsyncIterator[None]:
 
 
 app = FastAPI(
-    title="EduSpace API",
-    description="API образовательной платформы EduSpace",
+    title="ishkol API",
+    description="API образовательной платформы ishkol",
     version="0.2.0",
     lifespan=lifespan,
 )
@@ -52,4 +52,4 @@ app.include_router(favorites.router, prefix=API_PREFIX)
 @app.get(f"{API_PREFIX}/health", tags=["service"])
 def health() -> dict[str, str]:
     """Служебная проверка работоспособности backend."""
-    return {"status": "ok", "service": "eduspace-api"}
+    return {"status": "ok", "service": "ishkol-api"}
